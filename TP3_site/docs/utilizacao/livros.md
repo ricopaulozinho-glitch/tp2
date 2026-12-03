@@ -1,14 +1,12 @@
 ---
 sidebar_position: 1
-title: Gerir livros
-description: Adicionar, listar, editar e remover livros do catálogo.
 ---
 
 # Gerir livros
 
-## Adicionar um livro (opção 1)
+## Adicionar um livro
 
-Preencha os campos pedidos:
+Escolha a opção **1** do menu e preencha os campos:
 
 ```text
 Opção: 1
@@ -21,40 +19,24 @@ Exemplares: 2
   Livro adicionado com ID 1.
 ```
 
-:::caution Regras de validação
-- **Título**, **autor** e **ISBN** são obrigatórios.
-- O **ISBN é único**: não pode haver dois livros com o mesmo.
+:::caution Regras
+- O **ISBN** é único: não pode haver dois livros com o mesmo.
 - O número de **exemplares** tem de ser pelo menos 1.
-- O **ano** tem de ser válido (maior que 0 e não posterior ao ano atual).
-- Se deixar a categoria em branco, fica `Geral`.
 :::
 
-## Listar o catálogo (opção 2)
+## Listar e pesquisar
 
-Mostra todos os livros por ordem alfabética de título, com o ID, o autor e os exemplares **disponíveis/total**.
+- **Opção 2** lista todo o catálogo por ordem alfabética de título.
+- **Opção 5** pesquisa por título, autor, categoria ou ISBN (sem distinguir maiúsculas) e permite mostrar apenas livros disponíveis.
 
-## Editar um livro (opção 3)
+## Editar
 
-Indique o ID do livro. Para cada campo (título, autor, categoria e exemplares), escreva o novo valor ou deixe em branco para manter o atual.
+A **opção 3** pede o ID do livro. Deixe um campo em branco para manter o valor atual.
 
-:::info
-Não pode reduzir os exemplares para menos do que os que estão emprestados nesse momento.
+## Remover
+
+A **opção 4** remove um livro, mas só se **não tiver empréstimos ativos**.
+
+:::danger
+A remoção é definitiva. Peça sempre confirmação ao utilizador antes de apagar.
 :::
-
-## Remover um livro (opção 4)
-
-Indique o ID e confirme com `s`. A remoção só é possível se o livro **não tiver empréstimos ativos**.
-
-:::danger Atenção
-A remoção é definitiva e não há como a desfazer. Faça uma cópia de `dados/biblioteca.json` se tiver dúvidas.
-:::
-
-## Mensagens que pode ver
-
-| Situação | Mensagem |
-|---|---|
-| ISBN repetido | `Já existe um livro com o ISBN ...` |
-| Campos em falta | `Título, autor e ISBN são obrigatórios.` |
-| Exemplares inválidos | `O número de exemplares deve ser pelo menos 1.` |
-| Livro com empréstimos | `Não é possível remover: existem empréstimos ativos.` |
-| ID inexistente | `Livro N não encontrado.` |

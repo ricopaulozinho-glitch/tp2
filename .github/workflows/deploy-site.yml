@@ -3,20 +3,13 @@ name: Deploy do site
 on:
   push:
     branches: [main]
-    paths: ["TP3_site/**", ".github/workflows/deploy-site.yml"]
-  pull_request:
     paths: ["TP3_site/**"]
-  workflow_dispatch:
 
 permissions:
   contents: write
 
-concurrency:
-  group: deploy-site-${{ github.ref }}
-  cancel-in-progress: true
-
 jobs:
-  build:
+  deploy:
     runs-on: ubuntu-latest
     defaults:
       run:
@@ -30,9 +23,7 @@ jobs:
           cache-dependency-path: TP3_site/package-lock.json
       - run: npm ci
       - run: npm run build
-      - name: Publicar no GitHub Pages (só no main)
-        if: github.event_name != 'pull_request'
-        uses: peaceiris/actions-gh-pages@v4
+      - uses: peaceiris/actions-gh-pages@v4
         with:
           github_token: ${{ secrets.GITHUB_TOKEN }}
           publish_dir: TP3_site/build

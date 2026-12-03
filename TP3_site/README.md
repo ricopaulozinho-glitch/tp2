@@ -1,58 +1,43 @@
-# Site do BiblioConsole (TP3)
+# Website
 
-Site feito com [Docusaurus](https://docusaurus.io) 3 que apresenta e documenta a aplicação.
+This website is built using [Docusaurus](https://docusaurus.io/), a modern static website generator.
 
-**Endereço publicado:** https://ricopaulozinho-glitch.github.io/tp2/
-
-## Desenvolver localmente
+## Installation
 
 ```bash
-cd TP3_site
 npm install
-npm start          # abre http://localhost:3000/tp2/
 ```
 
-## Compilar
+**Note**: feel free to use the package manager of your choice.
+
+## Local Development
 
 ```bash
-npm run build      # gera a pasta build/
-npm run serve      # testa a versão compilada
+npm run start
 ```
 
-## O que tem
+This command starts a local development server and opens up a browser window. Most changes are reflected live without having to restart the server.
 
-- **Página inicial** com terminal de exemplo, estatísticas e passos de instalação
-- **Documentação** (`docs/`): instalação (com abas por sistema), demonstração, guia de utilização, desenvolvimento, referência e FAQ
-- **Diagramas Mermaid** na arquitetura, modelo de dados, fluxo de Git e plano de sprints
-- **Blog** (`blog/`) com o diário do projeto, autores e etiquetas
-- **Página da equipa** (`src/pages/equipa.js`)
-- **Pesquisa local** (plugin `@easyops-cn/docusaurus-search-local`)
-- **Tema claro e escuro** com cores próprias (`src/css/custom.css`)
+## Build
 
-## Estrutura
-
-```
-TP3_site/
-├── docs/                 # documentação (Markdown/MDX)
-├── blog/                 # artigos do blog
-├── src/
-│   ├── components/       # Terminal, HomepageFeatures
-│   ├── css/custom.css    # tema
-│   └── pages/            # página inicial e equipa
-├── static/img/           # logótipo, favicon, imagem de partilha
-├── docusaurus.config.js  # configuração
-└── sidebars.js           # barra lateral da documentação
+```bash
+npm run build
 ```
 
-## Publicação (GitHub Pages)
+This command generates static content into the `build` directory and can be served using any static contents hosting service.
 
-O workflow `.github/workflows/deploy-site.yml` compila o site e publica-o no ramo `gh-pages`
-a cada *push* para `main` que altere `TP3_site/`. Nos pull requests só compila, para validar.
+## Deployment
 
-Para ativar: no GitHub, `Settings` → `Pages` → *Source*: **Deploy from a branch** →
-ramo `gh-pages`, pasta `/ (root)`.
+Using SSH:
 
-## Configuração a ter em conta
+```bash
+USE_SSH=true npm run deploy
+```
 
-Em `docusaurus.config.js`: `url`, `baseUrl`, `organizationName` e `projectName` têm de
-corresponder ao repositório. Se o repositório mudar de nome, altere `REPO` no topo do ficheiro.
+Not using SSH:
+
+```bash
+GIT_USER=<Your GitHub username> npm run deploy
+```
+
+If you are using GitHub Pages for hosting, this command is a convenient way to build the website and push to the `gh-pages` branch.

@@ -1,3 +1,4 @@
+import clsx from 'clsx';
 import Heading from '@theme/Heading';
 import styles from './styles.module.css';
 
@@ -7,18 +8,8 @@ const FeatureList = [
     emoji: '📖',
     description: (
       <>
-        Adicione, edite, pesquise e remova livros. O <strong>ISBN é único</strong> e o
-        número de exemplares disponíveis é sempre calculado por si.
-      </>
-    ),
-  },
-  {
-    title: 'Utentes sob controlo',
-    emoji: '🧑‍🎓',
-    description: (
-      <>
-        Registo com email validado, edição, pesquisa e <strong>suspensão</strong> de
-        utentes que não cumprem as regras.
+        Adicione, edite, pesquise e remova livros com ISBN único e controlo de
+        exemplares disponíveis.
       </>
     ),
   },
@@ -27,28 +18,8 @@ const FeatureList = [
     emoji: '🔁',
     description: (
       <>
-        Prazo de <strong>14 dias</strong>, limite de 3 livros por utente e controlo
-        automático de disponibilidade.
-      </>
-    ),
-  },
-  {
-    title: 'Multas automáticas',
-    emoji: '⏱️',
-    description: (
-      <>
-        Ao devolver com atraso, a multa de <strong>0,10 € por dia</strong> é calculada
-        e mostrada na hora.
-      </>
-    ),
-  },
-  {
-    title: 'Dados seguros',
-    emoji: '💾',
-    description: (
-      <>
-        Tudo fica num ficheiro JSON com <strong>gravação atómica</strong>: nunca fica um
-        ficheiro a meio, mesmo que o programa feche.
+        Prazo de 14 dias, limite por utente e <strong>multa automática</strong> por
+        atraso na devolução.
       </>
     ),
   },
@@ -57,8 +28,8 @@ const FeatureList = [
     emoji: '✅',
     description: (
       <>
-        Só Python, <strong>sem dependências</strong>, com testes <code>pytest</code> a
-        cobrir as regras de negócio.
+        Apenas Python, sem dependências, com <code>pytest</code> a cobrir as regras
+        de negócio.
       </>
     ),
   },
@@ -66,11 +37,11 @@ const FeatureList = [
 
 function Feature({emoji, title, description}) {
   return (
-    <div className="col col--4 margin-bottom--lg">
-      <div className={styles.card}>
-        <div className={styles.emoji} aria-hidden="true">
-          {emoji}
-        </div>
+    <div className={clsx('col col--4')}>
+      <div className="text--center" style={{fontSize: '4rem'}} aria-hidden="true">
+        {emoji}
+      </div>
+      <div className="text--center padding-horiz--md">
         <Heading as="h3">{title}</Heading>
         <p>{description}</p>
       </div>
@@ -82,12 +53,9 @@ export default function HomepageFeatures() {
   return (
     <section className={styles.features}>
       <div className="container">
-        <Heading as="h2" className={styles.sectionTitle}>
-          Tudo o que uma pequena biblioteca precisa
-        </Heading>
         <div className="row">
-          {FeatureList.map((props) => (
-            <Feature key={props.title} {...props} />
+          {FeatureList.map((props, idx) => (
+            <Feature key={idx} {...props} />
           ))}
         </div>
       </div>

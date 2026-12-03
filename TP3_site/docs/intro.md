@@ -1,43 +1,40 @@
 ---
-slug: /intro
 sidebar_position: 1
-title: Introdução
-description: O que é o BiblioConsole, para quem serve e o que consegue fazer.
+slug: /intro
 ---
 
 # Introdução
 
-O **BiblioConsole** é uma aplicação de consola, escrita em Python, para gerir uma pequena biblioteca: o catálogo de livros, os utentes, os empréstimos, as devoluções e as multas por atraso.
+O **BiblioConsole** é uma aplicação de consola escrita em Python para gerir uma pequena biblioteca: catálogo de livros, utentes, empréstimos, devoluções e multas.
 
 :::tip Porquê a consola?
-Sem interface gráfica nem servidor web, a aplicação arranca em milissegundos, corre em qualquer sistema com Python, é fácil de testar e não depende de nenhuma biblioteca externa.
+Sem interface gráfica nem servidor web, a aplicação arranca em milissegundos, corre em qualquer sistema com Python e é fácil de testar e de automatizar.
 :::
 
-## O que consegue fazer
+## O que pode fazer
 
 | Área | Funcionalidades |
 |---|---|
-| **Livros** | Adicionar, listar, editar, remover e pesquisar |
-| **Utentes** | Registar, editar, suspender/reativar, remover e pesquisar |
-| **Empréstimos** | Emprestar, devolver, listar ativos e em atraso |
-| **Multas** | Cálculo automático na devolução (0,10 € por dia de atraso) |
-| **Relatórios** | Resumo geral e livros mais emprestados |
-| **Persistência** | Dados guardados num ficheiro JSON com gravação atómica |
+| Livros | Adicionar, listar, editar, remover, pesquisar |
+| Utentes | Registar, editar, suspender, remover |
+| Empréstimos | Emprestar, devolver, listar ativos e em atraso |
+| Relatórios | Resumo geral, livros mais emprestados |
 
-## Como está organizado este site
+## Instalação rápida
 
-- **[Instalação](/docs/instalacao)** e **[Demonstração](/docs/demo)**: para começar a usar.
-- **[Guia de utilização](/docs/utilizacao/livros)**: cada parte do menu explicada.
-- **[Desenvolvimento](/docs/desenvolvimento/arquitetura)**: arquitetura, modelo de dados, testes, Git e backlog Scrum.
-- **[Referência](/docs/referencia/menu)**: menu completo, regras de negócio e histórico de versões.
-- **[Perguntas frequentes](/docs/faq)**.
+```bash
+git clone https://github.com/grupo-ade/biblioconsole.git
+cd biblioconsole/TP2_app
+PYTHONPATH=src python -m biblioteca
+```
 
-## Contexto do projeto
+:::info Requisitos
+Python **3.10** ou superior. Não são necessárias dependências para executar.
+:::
 
-Este projeto foi desenvolvido na UC **Ambientes de Desenvolvimento Colaborativo** (ISE, Universidade do Algarve), com metodologia **Agile/Scrum** e controlo de versões em **Git**. O trabalho divide-se em três partes:
+## Próximos passos
 
-| Parte | Entrega | Onde |
-|---|---|---|
-| TP1 – Gestão do projeto | Backlog Scrum no Trello | [Backlog](/docs/desenvolvimento/backlog) |
-| TP2 – Aplicação | Código Python, testes, wiki | [Repositório no GitHub](https://github.com/ricopaulozinho-glitch/tp2) |
-| TP3 – Site | Este site, feito com Docusaurus | Está a ler |
+- [Instalação detalhada](./instalacao.md)
+- [Gerir livros](./utilizacao/livros.md)
+- [Empréstimos e multas](./utilizacao/emprestimos.md)
+- [Arquitetura](./desenvolvimento/arquitetura.md)
