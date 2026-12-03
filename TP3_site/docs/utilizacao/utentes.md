@@ -1,25 +1,48 @@
 ---
 sidebar_position: 2
+title: Gerir utentes
+description: Registar, editar, suspender e remover utentes.
 ---
 
 # Gerir utentes
 
-## Registar
+## Registar (opção 6)
 
-Opção **6**. O nome é obrigatório e o **email** tem de ser válido e único (guardado em minúsculas).
+```text
+Opção: 6
+Nome: Ana Silva
+Email: ana@exemplo.pt
+Telefone: 912345678
+  Utente registado com ID 1.
+```
 
-## Listar, editar e pesquisar
+- O **nome** é obrigatório.
+- O **email** tem de ser válido e **único**. É guardado em minúsculas, por isso `ANA@exemplo.pt` e `ana@exemplo.pt` são o mesmo.
+- O telefone é opcional.
+
+## Listar e pesquisar
 
 | Opção | Ação |
 |---|---|
-| 7 | Listar utentes por nome |
-| 8 | Alterar nome, email ou suspender/reativar |
-| 10 | Pesquisar por nome ou email |
+| 7 | Listar utentes por ordem alfabética do nome |
+| 10 | Pesquisar por parte do nome ou do email |
+
+Um utente suspenso aparece com a marca `[SUSPENSO]`.
+
+## Editar (opção 8)
+
+Depois de indicar o ID, escolha o que alterar:
+
+| Letra | Efeito |
+|---|---|
+| `n` | Alterar o nome |
+| `e` | Alterar o email |
+| `s` | Suspender ou reativar |
 
 ## Suspender um utente
 
-Um utente **suspenso** não pode pedir livros emprestados. Use a opção **8** → `s` para alternar o estado.
+Um utente **suspenso** não pode pedir livros emprestados. Serve para aplicar uma sanção sem apagar o historial. Use a opção `8` e a letra `s` para suspender, e repita para reativar.
 
-## Remover
+## Remover (opção 9)
 
-Opção **9**. Não é possível remover um utente com empréstimos ativos.
+Pede confirmação. Não é possível remover um utente que tenha **empréstimos ativos**.

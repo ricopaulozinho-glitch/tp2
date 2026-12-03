@@ -12,3 +12,13 @@ python:
   label: Python
   permalink: /python
   description: Desenvolvimento da aplicação
+
+testes:
+  label: Testes
+  permalink: /testes
+  description: Testes automáticos e qualidade
+
+docusaurus:
+  label: Docusaurus
+  permalink: /docusaurus
+  description: O site do projeto

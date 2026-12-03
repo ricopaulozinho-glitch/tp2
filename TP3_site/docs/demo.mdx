@@ -1,0 +1,110 @@
+---
+sidebar_position: 3
+title: Demonstração
+description: Uma sessão real da aplicação, passo a passo.
+---
+
+import Terminal from '@site/src/components/Terminal';
+
+# Demonstração
+
+Esta é uma sessão real do BiblioConsole. Os valores a seguir a `Opção:` são o que o utilizador escreve.
+
+## 1. Menu principal
+
+<Terminal title="biblioconsole">{`=== BiblioConsole ===
+ 1) Livros: adicionar        6) Utentes: adicionar
+ 2) Livros: listar           7) Utentes: listar
+ 3) Livros: editar           8) Utentes: editar / suspender
+ 4) Livros: remover          9) Utentes: remover
+ 5) Livros: pesquisar       10) Utentes: pesquisar
+11) Emprestar livro         12) Devolver livro
+13) Empréstimos ativos      14) Empréstimos em atraso
+15) Resumo e estatísticas    0) Sair`}</Terminal>
+
+## 2. Adicionar dois livros e listar o catálogo
+
+<Terminal title="opções 1 e 2">{`Opção: 1
+Título: Os Maias
+Autor: Eça de Queirós
+ISBN: 9789722034524
+Ano: 1888
+Categoria: Romance
+Exemplares: 2
+  Livro adicionado com ID 1.
+
+Opção: 1
+Título: Mensagem
+Autor: Fernando Pessoa
+ISBN: 9789722040938
+Ano: 1934
+Categoria: Poesia
+Exemplares: 1
+  Livro adicionado com ID 2.
+
+Opção: 2
+   ID  Título                         Autor                Disp.
+    2  Mensagem                       Fernando Pessoa       1/1
+    1  Os Maias                       Eça de Queirós        2/2`}</Terminal>
+
+A coluna **Disp.** mostra `disponíveis/total`.
+
+## 3. Registar um utente e fazer um empréstimo
+
+<Terminal title="opções 6, 11 e 13">{`Opção: 6
+Nome: Ana Silva
+Email: ana@exemplo.pt
+Telefone: 912345678
+  Utente registado com ID 1.
+
+Opção: 11
+ID do livro: 1
+ID do utente: 1
+  Empréstimo #1 registado. Devolver até 2026-12-17.
+
+Opção: 13
+  #1   Os Maias                     Ana Silva            até 2026-12-17`}</Terminal>
+
+## 4. Pesquisar apenas livros disponíveis
+
+<Terminal title="opção 5">{`Opção: 5
+Pesquisar: maias
+Só disponíveis (s/n): n
+   ID  Título                         Autor                Disp.
+    1  Os Maias                       Eça de Queirós        1/2`}</Terminal>
+
+Repare que **Os Maias** passou de `2/2` para `1/2`: um exemplar está emprestado.
+
+## 5. Resumo geral
+
+<Terminal title="opção 15">{`Opção: 15
+  Livros: 2 (3 exemplares) | Utentes: 1
+  Empréstimos ativos: 1 | Em atraso: 0
+  Mais emprestados:
+    1x Os Maias`}</Terminal>
+
+## 6. Devolver com atraso
+
+Se o livro for devolvido depois da data prevista, a multa aparece logo:
+
+<Terminal title="opção 12 (20 dias depois do empréstimo)">{`Opção: 12
+ID do empréstimo: 1
+  Devolução registada. Multa: 0.60 €.`}</Terminal>
+
+:::note Como se calcula
+O prazo é de 14 dias. Com 20 dias de empréstimo há **6 dias de atraso**, e 6 × 0,10 € = **0,60 €**.
+:::
+
+## Mensagens de erro
+
+A aplicação nunca mostra erros técnicos: avisa com uma mensagem clara e volta ao menu.
+
+<Terminal title="exemplos de erros">{`Opção: 11
+ID do livro: 2
+ID do utente: 99
+  Erro: Utente 99 não encontrado.
+
+Opção: 4
+ID do livro: 1
+Confirmar remoção (s/n): s
+  Erro: Não é possível remover: existem empréstimos ativos.`}</Terminal>
