@@ -2,40 +2,110 @@
 <rss version="2.0" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:content="http://purl.org/rss/1.0/modules/content/">
     <channel>
         <title>BiblioConsole Blog</title>
-        <link>https://exemplo.github.io/biblioconsole/blog</link>
+        <link>https://ricopaulozinho-glitch.github.io/tp2/blog</link>
         <description>BiblioConsole Blog</description>
-        <lastBuildDate>Thu, 15 Oct 2026 00:00:00 GMT</lastBuildDate>
+        <lastBuildDate>Thu, 03 Dec 2026 00:00:00 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <language>pt</language>
         <item>
+            <title><![CDATA[Construir o site com Docusaurus]]></title>
+            <link>https://ricopaulozinho-glitch.github.io/tp2/blog/site-com-docusaurus</link>
+            <guid>https://ricopaulozinho-glitch.github.io/tp2/blog/site-com-docusaurus</guid>
+            <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
+            <description><![CDATA[O último passo do projeto foi criar este site com o Docusaurus, para apresentar a aplicação e a documentação.]]></description>
+            <content:encoded><![CDATA[<p>O último passo do projeto foi criar este site com o <a href="https://docusaurus.io/" target="_blank" rel="noopener noreferrer" class="">Docusaurus</a>, para apresentar a aplicação e a documentação.</p>
+<!-- -->
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="o-que-usámos">O que usámos<a href="https://ricopaulozinho-glitch.github.io/tp2/blog/site-com-docusaurus#o-que-us%C3%A1mos" class="hash-link" aria-label="Link direto para O que usámos" title="Link direto para O que usámos" translate="no">​</a></h2>
+<ul>
+<li class=""><strong>Docs</strong> com barra lateral, abas por sistema operativo e diagramas Mermaid.</li>
+<li class=""><strong>Blog</strong> para contar o percurso do projeto.</li>
+<li class=""><strong>Pesquisa</strong> local, sem serviços externos.</li>
+<li class=""><strong>Tema</strong> claro e escuro, com cores próprias.</li>
+<li class=""><strong>Deploy automático</strong> para o GitHub Pages com GitHub Actions.</li>
+</ul>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="diagramas-em-texto">Diagramas em texto<a href="https://ricopaulozinho-glitch.github.io/tp2/blog/site-com-docusaurus#diagramas-em-texto" class="hash-link" aria-label="Link direto para Diagramas em texto" title="Link direto para Diagramas em texto" translate="no">​</a></h2>
+<p>Os diagramas da <a class="" href="https://ricopaulozinho-glitch.github.io/tp2/docs/desenvolvimento/arquitetura">arquitetura</a> e do <a class="" href="https://ricopaulozinho-glitch.github.io/tp2/docs/desenvolvimento/fluxo-git">fluxo de Git</a> são escritos em Mermaid dentro do próprio Markdown, por isso ficam versionados no Git como qualquer outro ficheiro.</p>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="publicar">Publicar<a href="https://ricopaulozinho-glitch.github.io/tp2/blog/site-com-docusaurus#publicar" class="hash-link" aria-label="Link direto para Publicar" title="Link direto para Publicar" translate="no">​</a></h2>
+<p>Cada <em>push</em> para <code>main</code> que altere a pasta <code>TP3_site</code> compila o site e publica-o no ramo <code>gh-pages</code>.</p>]]></content:encoded>
+            <category>Docusaurus</category>
+        </item>
+        <item>
+            <title><![CDATA[22 testes para dormir descansado]]></title>
+            <link>https://ricopaulozinho-glitch.github.io/tp2/blog/testes-automaticos</link>
+            <guid>https://ricopaulozinho-glitch.github.io/tp2/blog/testes-automaticos</guid>
+            <pubDate>Wed, 18 Nov 2026 00:00:00 GMT</pubDate>
+            <description><![CDATA[Com 22 testes pytest a cobrir as regras de negócio, passámos a poder mudar o código sem medo de estragar o que já funcionava.]]></description>
+            <content:encoded><![CDATA[<p>Com 22 testes <code>pytest</code> a cobrir as regras de negócio, passámos a poder mudar o código sem medo de estragar o que já funcionava.</p>
+<!-- -->
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="o-truque-das-datas">O truque das datas<a href="https://ricopaulozinho-glitch.github.io/tp2/blog/testes-automaticos#o-truque-das-datas" class="hash-link" aria-label="Link direto para O truque das datas" title="Link direto para O truque das datas" translate="no">​</a></h2>
+<p>Testar multas por atraso sem esperar semanas? Os métodos <code>emprestar</code> e <code>devolver</code> aceitam a data como argumento:</p>
+<div class="language-python codeBlockContainer_Ckt0 theme-code-block" style="--prism-color:#393A34;--prism-background-color:#f6f8fa"><div class="codeBlockContent_QJqH"><pre tabindex="0" class="prism-code language-python codeBlock_bY9V thin-scrollbar" style="color:#393A34;background-color:#f6f8fa"><code class="codeBlockLines_e6Vv"><div class="token-line" style="color:#393A34"><span class="token plain">inicio </span><span class="token operator" style="color:#393A34">=</span><span class="token plain"> date</span><span class="token punctuation" style="color:#393A34">.</span><span class="token plain">today</span><span class="token punctuation" style="color:#393A34">(</span><span class="token punctuation" style="color:#393A34">)</span><span class="token plain"> </span><span class="token operator" style="color:#393A34">-</span><span class="token plain"> timedelta</span><span class="token punctuation" style="color:#393A34">(</span><span class="token plain">days</span><span class="token operator" style="color:#393A34">=</span><span class="token number" style="color:#36acaa">20</span><span class="token punctuation" style="color:#393A34">)</span><span class="token plain"></span><br></div><div class="token-line" style="color:#393A34"><span class="token plain">emp </span><span class="token operator" style="color:#393A34">=</span><span class="token plain"> bib</span><span class="token punctuation" style="color:#393A34">.</span><span class="token plain">emprestar</span><span class="token punctuation" style="color:#393A34">(</span><span class="token number" style="color:#36acaa">1</span><span class="token punctuation" style="color:#393A34">,</span><span class="token plain"> </span><span class="token number" style="color:#36acaa">1</span><span class="token punctuation" style="color:#393A34">,</span><span class="token plain"> hoje</span><span class="token operator" style="color:#393A34">=</span><span class="token plain">inicio</span><span class="token punctuation" style="color:#393A34">)</span><span class="token plain"></span><br></div><div class="token-line" style="color:#393A34"><span class="token plain"></span><span class="token keyword" style="color:#00009f">assert</span><span class="token plain"> bib</span><span class="token punctuation" style="color:#393A34">.</span><span class="token plain">devolver</span><span class="token punctuation" style="color:#393A34">(</span><span class="token plain">emp</span><span class="token punctuation" style="color:#393A34">.</span><span class="token builtin">id</span><span class="token punctuation" style="color:#393A34">)</span><span class="token punctuation" style="color:#393A34">.</span><span class="token plain">multa </span><span class="token operator" style="color:#393A34">==</span><span class="token plain"> pytest</span><span class="token punctuation" style="color:#393A34">.</span><span class="token plain">approx</span><span class="token punctuation" style="color:#393A34">(</span><span class="token number" style="color:#36acaa">0.60</span><span class="token punctuation" style="color:#393A34">)</span><br></div></code></pre></div></div>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="integração-contínua">Integração contínua<a href="https://ricopaulozinho-glitch.github.io/tp2/blog/testes-automaticos#integra%C3%A7%C3%A3o-cont%C3%ADnua" class="hash-link" aria-label="Link direto para Integração contínua" title="Link direto para Integração contínua" translate="no">​</a></h2>
+<p>O GitHub Actions corre os testes em cada <em>push</em> e em cada <em>pull request</em>. Se algum falhar, o PR não deve ser aceite.</p>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="o-que-ficou-de-fora">O que ficou de fora<a href="https://ricopaulozinho-glitch.github.io/tp2/blog/testes-automaticos#o-que-ficou-de-fora" class="hash-link" aria-label="Link direto para O que ficou de fora" title="Link direto para O que ficou de fora" translate="no">​</a></h2>
+<p>Ainda não testamos a interface de consola. Está no <a class="" href="https://ricopaulozinho-glitch.github.io/tp2/docs/desenvolvimento/roadmap">roadmap</a> como possível melhoria.</p>]]></content:encoded>
+            <category>Testes</category>
+            <category>Python</category>
+        </item>
+        <item>
+            <title><![CDATA[Do CRUD às regras de negócio]]></title>
+            <link>https://ricopaulozinho-glitch.github.io/tp2/blog/crud-e-regras-de-negocio</link>
+            <guid>https://ricopaulozinho-glitch.github.io/tp2/blog/crud-e-regras-de-negocio</guid>
+            <pubDate>Thu, 05 Nov 2026 00:00:00 GMT</pubDate>
+            <description><![CDATA[A primeira parte da aplicação foi o CRUD de livros e utentes. A segunda, mais interessante, foram as regras de negócio: o que pode ou não acontecer num empréstimo.]]></description>
+            <content:encoded><![CDATA[<p>A primeira parte da aplicação foi o CRUD de livros e utentes. A segunda, mais interessante, foram as <strong>regras de negócio</strong>: o que pode ou não acontecer num empréstimo.</p>
+<!-- -->
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="separar-a-interface-das-regras">Separar a interface das regras<a href="https://ricopaulozinho-glitch.github.io/tp2/blog/crud-e-regras-de-negocio#separar-a-interface-das-regras" class="hash-link" aria-label="Link direto para Separar a interface das regras" title="Link direto para Separar a interface das regras" translate="no">​</a></h2>
+<p>Decidimos desde o início que o ficheiro <code>cli.py</code> só trata do teclado e do ecrã. Todas as regras vivem em <code>services.py</code>, na classe <code>Biblioteca</code>:</p>
+<div class="language-python codeBlockContainer_Ckt0 theme-code-block" style="--prism-color:#393A34;--prism-background-color:#f6f8fa"><div class="codeBlockTitle_OeMC">services.py</div><div class="codeBlockContent_QJqH"><pre tabindex="0" class="prism-code language-python codeBlock_bY9V thin-scrollbar" style="color:#393A34;background-color:#f6f8fa"><code class="codeBlockLines_e6Vv"><div class="token-line" style="color:#393A34"><span class="token keyword" style="color:#00009f">def</span><span class="token plain"> </span><span class="token function" style="color:#d73a49">emprestar</span><span class="token punctuation" style="color:#393A34">(</span><span class="token plain">self</span><span class="token punctuation" style="color:#393A34">,</span><span class="token plain"> livro_id</span><span class="token punctuation" style="color:#393A34">,</span><span class="token plain"> utente_id</span><span class="token punctuation" style="color:#393A34">,</span><span class="token plain"> hoje</span><span class="token operator" style="color:#393A34">=</span><span class="token boolean" style="color:#36acaa">None</span><span class="token punctuation" style="color:#393A34">)</span><span class="token punctuation" style="color:#393A34">:</span><span class="token plain"></span><br></div><div class="token-line" style="color:#393A34"><span class="token plain">    livro </span><span class="token operator" style="color:#393A34">=</span><span class="token plain"> self</span><span class="token punctuation" style="color:#393A34">.</span><span class="token plain">obter_livro</span><span class="token punctuation" style="color:#393A34">(</span><span class="token plain">livro_id</span><span class="token punctuation" style="color:#393A34">)</span><span class="token plain"></span><br></div><div class="token-line" style="color:#393A34"><span class="token plain">    utente </span><span class="token operator" style="color:#393A34">=</span><span class="token plain"> self</span><span class="token punctuation" style="color:#393A34">.</span><span class="token plain">obter_utente</span><span class="token punctuation" style="color:#393A34">(</span><span class="token plain">utente_id</span><span class="token punctuation" style="color:#393A34">)</span><span class="token plain"></span><br></div><div class="token-line" style="color:#393A34"><span class="token plain">    </span><span class="token keyword" style="color:#00009f">if</span><span class="token plain"> utente</span><span class="token punctuation" style="color:#393A34">.</span><span class="token plain">suspenso</span><span class="token punctuation" style="color:#393A34">:</span><span class="token plain"></span><br></div><div class="token-line" style="color:#393A34"><span class="token plain">        </span><span class="token keyword" style="color:#00009f">raise</span><span class="token plain"> ErroBiblioteca</span><span class="token punctuation" style="color:#393A34">(</span><span class="token string" style="color:#e3116c">"O utente está suspenso."</span><span class="token punctuation" style="color:#393A34">)</span><span class="token plain"></span><br></div><div class="token-line" style="color:#393A34"><span class="token plain">    </span><span class="token keyword" style="color:#00009f">if</span><span class="token plain"> livro</span><span class="token punctuation" style="color:#393A34">.</span><span class="token plain">disponiveis </span><span class="token operator" style="color:#393A34">&lt;</span><span class="token plain"> </span><span class="token number" style="color:#36acaa">1</span><span class="token punctuation" style="color:#393A34">:</span><span class="token plain"></span><br></div><div class="token-line" style="color:#393A34"><span class="token plain">        </span><span class="token keyword" style="color:#00009f">raise</span><span class="token plain"> ErroBiblioteca</span><span class="token punctuation" style="color:#393A34">(</span><span class="token string" style="color:#e3116c">"Não há exemplares disponíveis."</span><span class="token punctuation" style="color:#393A34">)</span><span class="token plain"></span><br></div><div class="token-line" style="color:#393A34"><span class="token plain">    </span><span class="token punctuation" style="color:#393A34">.</span><span class="token punctuation" style="color:#393A34">.</span><span class="token punctuation" style="color:#393A34">.</span><br></div></code></pre></div></div>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="erros-que-ensinam">Erros que ensinam<a href="https://ricopaulozinho-glitch.github.io/tp2/blog/crud-e-regras-de-negocio#erros-que-ensinam" class="hash-link" aria-label="Link direto para Erros que ensinam" title="Link direto para Erros que ensinam" translate="no">​</a></h2>
+<p>Em vez de deixar o Python mostrar uma mensagem técnica, lançamos um <code>ErroBiblioteca</code> com um texto claro. A consola apanha-o e mostra apenas a mensagem.</p>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="gravar-sem-medo">Gravar sem medo<a href="https://ricopaulozinho-glitch.github.io/tp2/blog/crud-e-regras-de-negocio#gravar-sem-medo" class="hash-link" aria-label="Link direto para Gravar sem medo" title="Link direto para Gravar sem medo" translate="no">​</a></h2>
+<p>Para não corromper o ficheiro de dados, a gravação é feita em duas etapas: primeiro para um ficheiro temporário e depois uma troca atómica. Veja os detalhes na <a class="" href="https://ricopaulozinho-glitch.github.io/tp2/docs/desenvolvimento/arquitetura">arquitetura</a>.</p>]]></content:encoded>
+            <category>Python</category>
+        </item>
+        <item>
             <title><![CDATA[O nosso fluxo de trabalho com Git]]></title>
-            <link>https://exemplo.github.io/biblioconsole/blog/fluxo-git</link>
-            <guid>https://exemplo.github.io/biblioconsole/blog/fluxo-git</guid>
+            <link>https://ricopaulozinho-glitch.github.io/tp2/blog/fluxo-git</link>
+            <guid>https://ricopaulozinho-glitch.github.io/tp2/blog/fluxo-git</guid>
             <pubDate>Thu, 15 Oct 2026 00:00:00 GMT</pubDate>
             <description><![CDATA[Adotámos ramos feature/ a partir de develop, com pull requests* revistos por um colega.]]></description>
             <content:encoded><![CDATA[<p>Adotámos ramos <code>feature/*</code> a partir de <code>develop</code>, com <em>pull requests</em> revistos por um colega.</p>
 <!-- -->
-<div class="language-bash codeBlockContainer_Ckt0 theme-code-block" style="--prism-color:#393A34;--prism-background-color:#f6f8fa"><div class="codeBlockContent_QJqH"><pre tabindex="0" class="prism-code language-bash codeBlock_bY9V thin-scrollbar" style="color:#393A34;background-color:#f6f8fa"><code class="codeBlockLines_e6Vv"><div class="token-line" style="color:#393A34"><span class="token function" style="color:#d73a49">git</span><span class="token plain"> checkout </span><span class="token parameter variable" style="color:#36acaa">-b</span><span class="token plain"> feature/US01-adicionar-livro develop</span><br></div></code></pre></div></div>
-<p>Cada ramo corresponde a uma user story e cada commit segue a convenção <code>tipo(US##): descrição</code>.</p>]]></content:encoded>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="um-ramo-por-user-story">Um ramo por user story<a href="https://ricopaulozinho-glitch.github.io/tp2/blog/fluxo-git#um-ramo-por-user-story" class="hash-link" aria-label="Link direto para Um ramo por user story" title="Link direto para Um ramo por user story" translate="no">​</a></h2>
+<p>Cada ramo corresponde a uma história do backlog e cada commit segue a convenção <code>tipo(US##): descrição</code>:</p>
+<div class="language-bash codeBlockContainer_Ckt0 theme-code-block" style="--prism-color:#393A34;--prism-background-color:#f6f8fa"><div class="codeBlockContent_QJqH"><pre tabindex="0" class="prism-code language-bash codeBlock_bY9V thin-scrollbar" style="color:#393A34;background-color:#f6f8fa"><code class="codeBlockLines_e6Vv"><div class="token-line" style="color:#393A34"><span class="token function" style="color:#d73a49">git</span><span class="token plain"> checkout </span><span class="token parameter variable" style="color:#36acaa">-b</span><span class="token plain"> feature/US01-adicionar-livro develop</span><br></div><div class="token-line" style="color:#393A34"><span class="token plain"></span><span class="token function" style="color:#d73a49">git</span><span class="token plain"> commit </span><span class="token parameter variable" style="color:#36acaa">-m</span><span class="token plain"> </span><span class="token string" style="color:#e3116c">"feat(US01): validar ISBN único"</span><br></div></code></pre></div></div>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="porquê-pull-requests">Porquê pull requests?<a href="https://ricopaulozinho-glitch.github.io/tp2/blog/fluxo-git#porqu%C3%AA-pull-requests" class="hash-link" aria-label="Link direto para Porquê pull requests?" title="Link direto para Porquê pull requests?" translate="no">​</a></h2>
+<ol>
+<li class="">Outra pessoa vê o código antes de ele entrar em <code>develop</code>.</li>
+<li class="">Os testes correm automaticamente no GitHub.</li>
+<li class="">A issue da user story fica ligada ao código que a resolve.</li>
+</ol>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="issues-como-ligação-ao-backlog">Issues como ligação ao backlog<a href="https://ricopaulozinho-glitch.github.io/tp2/blog/fluxo-git#issues-como-liga%C3%A7%C3%A3o-ao-backlog" class="hash-link" aria-label="Link direto para Issues como ligação ao backlog" title="Link direto para Issues como ligação ao backlog" translate="no">​</a></h2>
+<p>Cada user story tem uma issue no GitHub. Quando a história está concluída, a issue fecha-se com um comentário. Assim o quadro do Trello, o repositório e o código contam a mesma história.</p>
+<p>Veja o <a class="" href="https://ricopaulozinho-glitch.github.io/tp2/docs/desenvolvimento/fluxo-git">fluxo completo na documentação</a>.</p>]]></content:encoded>
             <category>Git</category>
         </item>
         <item>
             <title><![CDATA[Arranque do projeto BiblioConsole]]></title>
-            <link>https://exemplo.github.io/biblioconsole/blog/arranque-do-projeto</link>
-            <guid>https://exemplo.github.io/biblioconsole/blog/arranque-do-projeto</guid>
+            <link>https://ricopaulozinho-glitch.github.io/tp2/blog/arranque-do-projeto</link>
+            <guid>https://ricopaulozinho-glitch.github.io/tp2/blog/arranque-do-projeto</guid>
             <pubDate>Thu, 01 Oct 2026 00:00:00 GMT</pubDate>
-            <description><![CDATA[Começámos o projeto com a construção do backlog do produto: 57 user stories em 10 épicos.]]></description>
-            <content:encoded><![CDATA[<p>Começámos o projeto com a construção do <strong>backlog do produto</strong>: 57 user stories em 10 épicos.</p>
+            <description><![CDATA[Começámos o projeto com o backlog do produto: 57 user stories em 10 épicos, organizadas num quadro do Trello.]]></description>
+            <content:encoded><![CDATA[<p>Começámos o projeto com o <strong>backlog do produto</strong>: 57 user stories em 10 épicos, organizadas num quadro do Trello.</p>
 <!-- -->
-<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="o-que-decidimos">O que decidimos<a href="https://exemplo.github.io/biblioconsole/blog/arranque-do-projeto#o-que-decidimos" class="hash-link" aria-label="Link direto para O que decidimos" title="Link direto para O que decidimos" translate="no">​</a></h2>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="o-que-decidimos">O que decidimos<a href="https://ricopaulozinho-glitch.github.io/tp2/blog/arranque-do-projeto#o-que-decidimos" class="hash-link" aria-label="Link direto para O que decidimos" title="Link direto para O que decidimos" translate="no">​</a></h2>
 <ul>
-<li class="">Tema: gestão de biblioteca</li>
-<li class="">Aplicação apenas de <strong>consola</strong>, em Python</li>
-<li class="">Metodologia <strong>Scrum</strong> com sprints de duas semanas</li>
+<li class=""><strong>Tema:</strong> gestão de biblioteca.</li>
+<li class=""><strong>Aplicação</strong> apenas de consola, em Python, sem bibliotecas gráficas nem web.</li>
+<li class=""><strong>Metodologia:</strong> Scrum, com sprints de duas semanas.</li>
+<li class=""><strong>Funções:</strong> Micael (Scrum Master), Gabriel (Product Owner) e Danny (Developer).</li>
 </ul>
-<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="lições-do-sprint-0">Lições do Sprint 0<a href="https://exemplo.github.io/biblioconsole/blog/arranque-do-projeto#li%C3%A7%C3%B5es-do-sprint-0" class="hash-link" aria-label="Link direto para Lições do Sprint 0" title="Link direto para Lições do Sprint 0" translate="no">​</a></h2>
-<p>Escrever critérios de aceitação logo na criação das histórias poupou muitas dúvidas mais tarde.</p>]]></content:encoded>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="o-que-aprendemos-no-sprint-0">O que aprendemos no Sprint 0<a href="https://ricopaulozinho-glitch.github.io/tp2/blog/arranque-do-projeto#o-que-aprendemos-no-sprint-0" class="hash-link" aria-label="Link direto para O que aprendemos no Sprint 0" title="Link direto para O que aprendemos no Sprint 0" translate="no">​</a></h2>
+<p>Escrever <strong>critérios de aceitação</strong> logo ao criar cada história poupou muitas dúvidas mais tarde. Uma história como "Emprestar livro" só fica clara quando diz o que acontece se o utente estiver suspenso ou se não houver exemplares.</p>
+<div class="theme-admonition theme-admonition-tip admonition_xJq3 alert alert--success"><div class="admonitionHeading_Gvgb"><span class="admonitionIcon_Rf37"><svg viewBox="0 0 12 16"><path fill-rule="evenodd" d="M6.5 0C3.48 0 1 2.19 1 5c0 .92.55 2.25 1 3 1.34 2.25 1.78 2.78 2 4v1h5v-1c.22-1.22.66-1.75 2-4 .45-.75 1-2.08 1-3 0-2.81-2.48-5-5.5-5zm3.64 7.48c-.25.44-.47.8-.67 1.11-.86 1.41-1.25 2.06-1.45 3.23-.02.05-.02.11-.02.17H5c0-.06 0-.13-.02-.17-.2-1.17-.59-1.83-1.45-3.23-.2-.31-.42-.67-.67-1.11C2.44 6.78 2 5.65 2 5c0-2.2 2.02-4 4.5-4 1.22 0 2.36.42 3.22 1.19C10.55 2.94 11 3.94 11 5c0 .66-.44 1.78-.86 2.48zM4 14h5c-.23 1.14-1.3 2-2.5 2s-2.27-.86-2.5-2z"></path></svg></span>dica</div><div class="admonitionContent_BuS1"><p>Quanto mais completo o backlog, mais fácil é decidir o que entra em cada sprint. Mesmo as histórias que sabemos que não vamos implementar têm lugar: servem de roadmap.</p></div></div>
+<p>No próximo artigo contamos como organizámos o Git.</p>]]></content:encoded>
             <category>Scrum</category>
         </item>
     </channel>

@@ -1,0 +1,1 @@
+"use strict";(self.webpackChunkt_p_3_site=self.webpackChunkt_p_3_site||[]).push([["9552"],{2655(e){e.exports=JSON.parse('{"metadata":{"permalink":"/tp2/blog","page":1,"postsPerPage":10,"totalPages":1,"totalCount":5,"blogDescription":"O que fomos aprendendo ao construir o BiblioConsole","blogTitle":"Di\xe1rio do projeto"}}')}}]);

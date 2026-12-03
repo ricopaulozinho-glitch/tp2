@@ -1,0 +1,1 @@
+"use strict";(self.webpackChunkt_p_3_site=self.webpackChunkt_p_3_site||[]).push([["3220"],{1912(t){t.exports=JSON.parse('{"blogBasePath":"/tp2/blog","blogTitle":"Di\xe1rio do projeto","authorsListPath":"/tp2/blog/authors"}')}}]);
