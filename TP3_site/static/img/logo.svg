@@ -1,8 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="BiblioConsole">
-  <rect width="64" height="64" rx="14" fill="#2e5e4e"/>
-  <path d="M10 17c7-3 15-2 22 3v29c-7-5-15-6-22-3z" fill="#f6efe0"/>
-  <path d="M54 17c-7-3-15-2-22 3v29c7-5 15-6 22-3z" fill="#e6d8b8"/>
-  <path d="M38 29l7 5-7 5" fill="none" stroke="#c9892b" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
-  <path d="M47 41h5" stroke="#c9892b" stroke-width="3.2" stroke-linecap="round"/>
-  <path d="M17 26h9M17 32h9M17 38h7" stroke="#2e5e4e" stroke-width="2.4" stroke-linecap="round" opacity=".55"/>
-</svg>
