@@ -1,0 +1,53 @@
+---
+sidebar_position: 1
+title: Introdução e Instalação
+---
+
+# Bem-vindo ao BiblioConsole 📚
+
+O **BiblioConsole** é uma aplicação de **gestão de biblioteca em consola de texto**, desenvolvida em **Python**, que permite gerir livros, utentes, empréstimos e devoluções de forma rápida e organizada.
+
+:::tip Objetivo do Projeto
+Demonstrar o desenvolvimento colaborativo de software utilizando **Agile (Scrum/Kanban)**, **Git/GitHub** (*branches*, *issues* e *pull requests*) e documentação moderna com **Docusaurus**.
+:::
+
+## Requisitos do Sistema
+
+Antes de executar a aplicação, garante que tens instalado:
+
+* **Python 3.10** ou superior
+* **Git** para clonar o repositório
+* *(Opcional)* **pytest** para executar os testes automatizados
+
+## Como Instalar e Executar
+
+1. **Clonar o repositório do projeto:**
+
+```bash
+git clone https://github.com
+cd tp2/TP2_app
+```
+
+2. **Executar a aplicação principal na consola:**
+
+```bash
+python main.py
+```
+
+3. **Correr os testes unitários (opcional):**
+
+```bash
+pytest
+```
+
+## Funcionalidades Principais (CRUD)
+
+| Módulo | Operações Suportadas | Ficheiro de Dados |
+| :--- | :--- | :--- |
+| **Livros** | Adicionar, pesquisar, editar e remover exemplares | `livros.json` |
+| **Utentes** | Registar leitores, consultar histórico e atualizar dados | `utentes.json` |
+| **Empréstimos** | Registar requisições, devoluções e cálculo de multas | `emprestimos.json` |
+
+:::warning Persistência de Dados
+Todos os registos são guardados localmente em formato **JSON**. Não elimines manualmente os ficheiros da pasta de dados durante a execução do programa.
+:::
