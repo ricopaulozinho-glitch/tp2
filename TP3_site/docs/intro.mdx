@@ -1,47 +1,53 @@
 ---
 sidebar_position: 1
+title: Introdução e Instalação
 ---
 
-# Tutorial Intro
+# Bem-vindo ao BiblioConsole 📚
 
-Let's discover **Docusaurus in less than 5 minutes**.
+O **BiblioConsole** é uma aplicação de **gestão de biblioteca em consola de texto**, desenvolvida em **Python**, que permite gerir livros, utentes, empréstimos e devoluções de forma rápida e organizada.
 
-## Getting Started
+:::tip Objetivo do Projeto
+Demonstrar o desenvolvimento colaborativo de software utilizando **Agile (Scrum/Kanban)**, **Git/GitHub** (*branches*, *issues* e *pull requests*) e documentação moderna com **Docusaurus**.
+:::
 
-Get started by **creating a new site**.
+## Requisitos do Sistema
 
-Or **try Docusaurus immediately** with **[docusaurus.new](https://docusaurus.new)**.
+Antes de executar a aplicação, garante que tens instalado:
 
-### What you'll need
+* **Python 3.10** ou superior
+* **Git** para clonar o repositório
+* *(Opcional)* **pytest** para executar os testes automatizados
 
-- [Node.js](https://nodejs.org/en/download/) version 20.0 or above:
-  - When installing Node.js, you are recommended to check all checkboxes related to dependencies.
+## Como Instalar e Executar
 
-## Generate a new site
-
-Generate a new Docusaurus site using the **classic template**.
-
-The classic template will automatically be added to your project after you run the command:
-
-```bash
-npm init docusaurus@latest my-website classic
-```
-
-You can type this command into Command Prompt, Powershell, Terminal, or any other integrated terminal of your code editor.
-
-The command also installs all necessary dependencies you need to run Docusaurus.
-
-## Start your site
-
-Run the development server:
+1. **Clonar o repositório do projeto:**
 
 ```bash
-cd my-website
-npm run start
+git clone https://github.com
+cd tp2/TP2_app
 ```
 
-The `cd` command changes the directory you're working with. In order to work with your newly created Docusaurus site, you'll need to navigate the terminal there.
+2. **Executar a aplicação principal na consola:**
 
-The `npm run start` command builds your website locally and serves it through a development server, ready for you to view at http://localhost:3000/.
+```bash
+python main.py
+```
 
-Open `docs/intro.md` (this page) and edit some lines: the site **reloads automatically** and displays your changes.
+3. **Correr os testes unitários (opcional):**
+
+```bash
+pytest
+```
+
+## Funcionalidades Principais (CRUD)
+
+| Módulo | Operações Suportadas | Ficheiro de Dados |
+| :--- | :--- | :--- |
+| **Livros** | Adicionar, pesquisar, editar e remover exemplares | `livros.json` |
+| **Utentes** | Registar leitores, consultar histórico e atualizar dados | `utentes.json` |
+| **Empréstimos** | Registar requisições, devoluções e cálculo de multas | `emprestimos.json` |
+
+:::warning Persistência de Dados
+Todos os registos são guardados localmente em formato **JSON**. Não elimines manualmente os ficheiros da pasta de dados durante a execução do programa.
+:::
