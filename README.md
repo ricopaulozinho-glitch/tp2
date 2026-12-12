@@ -6,7 +6,8 @@ Tema: **Gestão de biblioteca** (aplicação de consola em Python).
 |---|---|---|
 | TP1 – Gestão do projeto | [`TP1_backlog/`](TP1_backlog/BACKLOG.md) | Product Backlog Scrum: 57 user stories, 10 épicos, sprints, riscos |
 | TP2 – Aplicação | [`TP2_app/`](TP2_app/README.md) | App Python com CRUD, testes `pytest`, docstrings, wiki e fluxo Git |
-| TP3 – Site | _(em desenvolvimento)_ | Site Docusaurus que apresenta a aplicação |
+| TP3 – Site | [`TP3_site/`](TP3_site/) | Site Docusaurus que apresenta a aplicação, equipa e documentação |
+
 
 
 
