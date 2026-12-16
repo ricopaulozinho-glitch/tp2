@@ -11,7 +11,7 @@ const config = {
     v4: true,
   },
 
-  url: 'https://github.io',
+  url: 'https://ricopaulozinho-glitch.github.io',
   baseUrl: '/tp2/',
 
   organizationName: 'ricopaulozinho-glitch',
@@ -32,11 +32,11 @@ const config = {
       ({
         docs: {
           sidebarPath: './sidebars.js',
-          editUrl: 'https://github.com',
+          editUrl: 'https://github.com/ricopaulozinho-glitch/tp2/tree/main/TP3_site/',
         },
         blog: {
           showReadingTime: true,
-          editUrl: 'https://github.com',
+          editUrl: 'https://github.com/ricopaulozinho-glitch/tp2/tree/main/TP3_site/',
         },
         theme: {
           customCss: './src/css/custom.css',
@@ -64,7 +64,7 @@ const config = {
           {to: '/blog', label: 'Novidades', position: 'left'},
           {to: '/equipa', label: 'Equipa', position: 'left'},
           {
-            href: 'https://github.com',
+            href: 'https://github.com/ricopaulozinho-glitch/tp2',
             label: 'GitHub',
             position: 'right',
           },
@@ -87,11 +87,11 @@ const config = {
             items: [
               {
                 label: 'Repositório GitHub',
-                href: 'https://github.com',
+                href: 'https://github.com/ricopaulozinho-glitch/tp2',
               },
               {
                 label: 'Wiki Técnica',
-                href: 'https://github.com',
+                href: 'https://github.com/ricopaulozinho-glitch/tp2/wiki',
               },
             ],
           },
