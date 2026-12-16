@@ -2,3 +2,8 @@ git:
   label: Git
   permalink: /git
   description: Controlo de versões e fluxo de trabalho do grupo
+
+scrum:
+  label: Scrum
+  permalink: /scrum
+  description: Metodologia ágil usada pelo grupo
