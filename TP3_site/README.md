@@ -1,43 +1,24 @@
-# Website
+# Site do BiblioConsole
 
-This website is built using [Docusaurus](https://docusaurus.io/), a modern static website generator.
+Site feito com [Docusaurus](https://docusaurus.io/) que apresenta a aplicação, a documentação, o blog e a equipa.
 
-## Installation
+## Desenvolvimento local
 
 ```bash
 npm install
+npm start
 ```
 
-**Note**: feel free to use the package manager of your choice.
+O site abre em `http://localhost:3000/tp2/`.
 
-## Local Development
-
-```bash
-npm run start
-```
-
-This command starts a local development server and opens up a browser window. Most changes are reflected live without having to restart the server.
-
-## Build
+## Compilar
 
 ```bash
 npm run build
 ```
 
-This command generates static content into the `build` directory and can be served using any static contents hosting service.
+## Publicação
 
-## Deployment
+O site é publicado automaticamente no GitHub Pages quando se junta código ao ramo `main` (workflow `.github/workflows/deploy-site.yml`).
 
-Using SSH:
-
-```bash
-USE_SSH=true npm run deploy
-```
-
-Not using SSH:
-
-```bash
-GIT_USER=<Your GitHub username> npm run deploy
-```
-
-If you are using GitHub Pages for hosting, this command is a convenient way to build the website and push to the `gh-pages` branch.
+Endereço: https://ricopaulozinho-glitch.github.io/tp2/
