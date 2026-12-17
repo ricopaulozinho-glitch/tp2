@@ -8,46 +8,59 @@ title: Introdução e Instalação
 O **BiblioConsole** é uma aplicação de **gestão de biblioteca em consola de texto**, desenvolvida em **Python**, que permite gerir livros, utentes, empréstimos e devoluções de forma rápida e organizada.
 
 :::tip Objetivo do Projeto
-Demonstrar o desenvolvimento colaborativo de software utilizando **Agile (Scrum/Kanban)**, **Git/GitHub** (*branches*, *issues* e *pull requests*) e documentação moderna com **Docusaurus**.
+Demonstrar o desenvolvimento colaborativo de software utilizando **Scrum**, **Git/GitHub** (*branches*, *issues* e *pull requests*) e documentação moderna com **Docusaurus**.
 :::
 
 ## Requisitos do Sistema
 
-Antes de executar a aplicação, garante que tens instalado:
-
-* **Python 3.10** ou superior
-* **Git** para clonar o repositório
-* *(Opcional)* **pytest** para executar os testes automatizados
+- **Python 3.10** ou superior
+- **Git** para clonar o repositório
+- *(Opcional)* **pytest** para executar os testes automatizados
 
 ## Como Instalar e Executar
 
-1. **Clonar o repositório do projeto:**
+1. **Clonar o repositório:**
 
 ```bash
-git clone https://github.com
+git clone https://github.com/ricopaulozinho-glitch/tp2.git
 cd tp2/TP2_app
 ```
 
-2. **Executar a aplicação principal na consola:**
+2. **Criar o ambiente virtual e instalar as dependências de desenvolvimento:**
 
 ```bash
-python main.py
+python -m venv .venv
+source .venv/bin/activate          # Windows: .venv\Scripts\activate
+pip install -r requirements-dev.txt
 ```
 
-3. **Correr os testes unitários (opcional):**
+3. **Executar a aplicação:**
 
 ```bash
-pytest
+PYTHONPATH=src python -m biblioteca
 ```
 
-## Funcionalidades Principais (CRUD)
+No Windows (PowerShell):
 
-| Módulo | Operações Suportadas | Ficheiro de Dados |
-| :--- | :--- | :--- |
-| **Livros** | Adicionar, pesquisar, editar e remover exemplares | `livros.json` |
-| **Utentes** | Registar leitores, consultar histórico e atualizar dados | `utentes.json` |
-| **Empréstimos** | Registar requisições, devoluções e cálculo de multas | `emprestimos.json` |
+```powershell
+$env:PYTHONPATH="src"; python -m biblioteca
+```
 
-:::warning Persistência de Dados
-Todos os registos são guardados localmente em formato **JSON**. Não elimines manualmente os ficheiros da pasta de dados durante a execução do programa.
+4. **Correr os testes (opcional):**
+
+```bash
+python -m pytest
+```
+
+## Funcionalidades Principais
+
+| Módulo | Operações |
+| :--- | :--- |
+| **Livros** | Adicionar, listar, editar, remover e pesquisar |
+| **Utentes** | Registar, listar, editar, suspender, remover e pesquisar |
+| **Empréstimos** | Emprestar, devolver, listar ativos e em atraso |
+| **Relatórios** | Resumo geral e livros mais emprestados |
+
+:::info Persistência de dados
+Os dados ficam guardados em formato **JSON** no ficheiro `dados/biblioteca.json`, criado automaticamente na primeira execução.
 :::
