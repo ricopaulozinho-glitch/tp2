@@ -5,41 +5,46 @@ import styles from './styles.module.css';
 const FeatureList = [
   {
     title: 'Gestão Completa de Livros e Utentes',
-    Svg: require('@site/static/img/undraw_docusaurus_mountain.svg').default,
+    emoji: '📚',
     description: (
       <>
-        Executa todas as operações <strong>CRUD</strong> (Criar, Consultar, Atualizar e Eliminar)
-        sobre o catálogo de livros e registos de leitores diretamente na consola.
+        Executa todas as operações <strong>CRUD</strong> (criar, consultar,
+        atualizar e eliminar) sobre o catálogo de livros e os registos de
+        leitores, diretamente na consola.
       </>
     ),
   },
   {
     title: 'Empréstimos, Devoluções e Multas',
-    Svg: require('@site/static/img/undraw_docusaurus_tree.svg').default,
+    emoji: '🔄',
     description: (
       <>
         Controla prazos de entrega, regista devoluções em segundos e calcula
-        automaticamente penalizações por atraso com persistência em ficheiros JSON.
+        automaticamente multas por atraso, com os dados guardados em JSON.
       </>
     ),
   },
   {
     title: '100% Python e Trabalho Colaborativo',
-    Svg: require('@site/static/img/undraw_docusaurus_react.svg').default,
+    emoji: '🐍',
     description: (
       <>
-        Desenvolvido em Python puro sem dependências gráficas pesadas, testado com{' '}
-        <code>pytest</code> e gerido com Git, GitHub e metodologias ágeis.
+        Desenvolvido em Python, testado com <code>pytest</code> e gerido com
+        Git, GitHub e Scrum.
       </>
     ),
   },
 ];
 
-function Feature({Svg, title, description}) {
+function Feature({emoji, title, description}) {
   return (
     <div className={clsx('col col--4')}>
-      <div className="text--center">
-        <Svg className={styles.featureSvg} role="img" />
+      <div
+        className="text--center"
+        style={{fontSize: '5rem', lineHeight: 1.4}}
+        role="img"
+        aria-label={title}>
+        {emoji}
       </div>
       <div className="text--center padding-horiz--md">
         <Heading as="h3">{title}</Heading>

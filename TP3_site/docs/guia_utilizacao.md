@@ -5,30 +5,28 @@ title: Guia de Utilização
 
 # Guia de Utilização na Consola 🖥️
 
-Ao iniciar o **BiblioConsole**, é apresentado um menu interativo numerado no terminal.
+Ao iniciar o **BiblioConsole**, é apresentado um menu numerado no terminal.
 
-## Exemplo de Menu Principal
+## Menu Principal
 
 ```text
-========================================
-       BIBLIOCONSOLE - MENU PRINCIPAL
-========================================
-1. Gerir Livros (Adicionar / Listar / Editar / Remover)
-2. Gerir Utentes
-3. Registar Empréstimo
-4. Registar Devolução
-5. Consultar Estatísticas e Multas
-0. Sair
-========================================
-Escolha uma opção:
+=== BiblioConsole ===
+ 1) Livros: adicionar        6) Utentes: adicionar
+ 2) Livros: listar           7) Utentes: listar
+ 3) Livros: editar           8) Utentes: editar / suspender
+ 4) Livros: remover          9) Utentes: remover
+ 5) Livros: pesquisar       10) Utentes: pesquisar
+11) Emprestar livro         12) Devolver livro
+13) Empréstimos ativos      14) Empréstimos em atraso
+15) Resumo e estatísticas    0) Sair
 ```
 
-## Regras de Negócio Importantes
+## Regras de Negócio
 
-* **Limite de Empréstimos:** Cada utente pode requisitar até **3 livros em simultâneo**.
-* **Prazo de Devolução:** O prazo padrão de empréstimo é de **15 dias seguidos**.
-* **Cálculo de Multas:** Atrasos na entrega aplicam uma penalização diária automática.
+- **Limite de empréstimos:** cada utente pode ter até **3 livros** em simultâneo.
+- **Prazo de devolução:** **14 dias**.
+- **Multa por atraso:** **0,10 € por dia** de atraso, calculada na devolução.
 
-:::info Dica de Navegação
-Em qualquer submenu, podes introduzir `0` para regressar imediatamente ao menu principal sem alterar os dados.
+:::info Sair
+Escreve `0` no menu principal para terminar a aplicação.
 :::
