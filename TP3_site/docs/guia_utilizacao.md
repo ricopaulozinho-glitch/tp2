@@ -30,3 +30,16 @@ Ao iniciar o **BiblioConsole**, é apresentado um menu numerado no terminal.
 :::info Sair
 Escreve `0` no menu principal para terminar a aplicação.
 :::
+## Exemplos de utilização
+
+### Adicionar e listar livros
+
+![Adicionar e listar livros na consola](/img/consola-livros.png)
+
+### Registar utente e emprestar um livro
+
+![Registar utente e emprestar um livro](/img/consola-emprestimo.png)
+
+### Devolver um livro em atraso (multa)
+
+![Devolução com multa por atraso](/img/consola-multa.png)
