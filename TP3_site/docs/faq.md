@@ -16,3 +16,6 @@ Todo o código-fonte da aplicação e da documentação encontra-se disponível 
 
 ### Como reportar um problema ou sugerir melhorias?
 Podes abrir uma nova *Issue* diretamente no separador **Issues** do repositório no GitHub para que a equipa analise o pedido.
+
+### A aplicação funciona em Windows, Linux e macOS?
+Sim, como foi desenvolvida em Python padrão, é compatível com qualquer sistema operativo que tenha o Python 3 instalado.
