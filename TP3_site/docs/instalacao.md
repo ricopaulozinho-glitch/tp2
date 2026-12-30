@@ -23,3 +23,7 @@ Para executar a aplicação **BiblioConsole** localmente, certifica-te de que te
    ```bash
    cd tp2/TP2_app
    ```
+   
+:::note Nota
+Certifica-te de que tens permissões de escrita na pasta onde executas a aplicação para que os dados sejam guardados corretamente.
+:::
