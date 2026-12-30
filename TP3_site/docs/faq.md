@@ -7,3 +7,6 @@ title: Perguntas Frequentes (FAQ)
 
 ### Como guardo as alterações feitas na biblioteca?
 Os dados são guardados automaticamente nos ficheiros locais sempre que sais da aplicação através da opção do menu principal.
+
+### O que fazer se ocorrer um erro ao iniciar?
+Verifica se estás dentro da pasta `TP2_app` antes de executares o ficheiro principal em Python.
