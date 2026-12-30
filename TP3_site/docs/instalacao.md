@@ -10,3 +10,16 @@ Para executar a aplicação **BiblioConsole** localmente, certifica-te de que te
 ## Pré-requisitos
 - **Python 3.8** ou superior
 - **Git** para clonar o repositório
+
+
+## Como obter o projeto
+
+1. Abre o terminal no teu computador.
+2. Clona o repositório com o comando:
+   ```bash
+   git clone https://github.com
+   ```
+3. Entra na pasta da aplicação:
+   ```bash
+   cd tp2/TP2_app
+   ```
