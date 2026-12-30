@@ -51,3 +51,6 @@ Utiliza sempre os números indicados no menu principal para navegar entre as op�
 ## Boas Práticas de Utilização
 - Confirma sempre o identificador (ID) do livro ou do utente antes de registar um empréstimo ou devolução.
 - Evita fechar a janela da consola diretamente no botão de fechar; usa sempre a opção `0` do menu principal.
+
+## Dicas de Pesquisa
+Na pesquisa de livros ou utentes, podes introduzir apenas parte do título ou do nome para obter resultados aproximados.
