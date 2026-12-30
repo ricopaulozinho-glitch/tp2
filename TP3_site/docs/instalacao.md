@@ -24,9 +24,7 @@ Para executar a aplicação **BiblioConsole** localmente, certifica-te de que te
    cd tp2/TP2_app
    ```
    
-:::note Nota
-Certifica-te de que tens permissões de escrita na pasta onde executas a aplicação para que os dados sejam guardados corretamente.
-:::
+> **Nota:** Certifica-te de que tens permissões de escrita na pasta onde executas a aplicação para que os dados sejam guardados corretamente.
 
 ## Dependências Externas
 A aplicação principal foi desenvolvida utilizando apenas bibliotecas padrão do Python, não sendo necessário instalar pacotes externos adicionais.
