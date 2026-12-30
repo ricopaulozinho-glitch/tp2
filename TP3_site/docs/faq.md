@@ -13,3 +13,6 @@ Verifica se estás dentro da pasta `TP2_app` antes de executares o ficheiro prin
 
 ### Onde posso consultar o código-fonte?
 Todo o código-fonte da aplicação e da documentação encontra-se disponível publicamente no repositório oficial do GitHub da equipa.
+
+### Como reportar um problema ou sugerir melhorias?
+Podes abrir uma nova *Issue* diretamente no separador **Issues** do repositório no GitHub para que a equipa analise o pedido.
