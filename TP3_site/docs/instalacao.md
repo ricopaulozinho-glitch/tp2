@@ -17,7 +17,7 @@ Para executar a aplicação **BiblioConsole** localmente, certifica-te de que te
 1. Abre o terminal no teu computador.
 2. Clona o repositório com o comando:
    ```bash
-   git clone https://github.com
+   git clone https://github.com/ricopaulozinho-glitch/tp2.git
    ```
 3. Entra na pasta da aplicação:
    ```bash
