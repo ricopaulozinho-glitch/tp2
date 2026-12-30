@@ -10,3 +10,6 @@ Os dados são guardados automaticamente nos ficheiros locais sempre que sais da 
 
 ### O que fazer se ocorrer um erro ao iniciar?
 Verifica se estás dentro da pasta `TP2_app` antes de executares o ficheiro principal em Python.
+
+### Onde posso consultar o código-fonte?
+Todo o código-fonte da aplicação e da documentação encontra-se disponível publicamente no repositório oficial do GitHub da equipa.
