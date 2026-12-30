@@ -40,6 +40,10 @@ Escreve `0` no menu principal para terminar a aplicação.
 
 ![Registar utente e emprestar um livro](/img/consola-emprestimo.png)
 
+:::tip Dica
+Utiliza sempre os números indicados no menu principal para navegar entre as opções de gestão de livros e utilizadores.
+:::
+
 ### Devolver um livro em atraso (multa)
 
 ![Devolução com multa por atraso](/img/consola-multa.png)
