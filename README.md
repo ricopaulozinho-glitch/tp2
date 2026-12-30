@@ -15,3 +15,7 @@ Tema: **Gestão de biblioteca** (aplicação de consola em Python).
 
 - `python -m pytest` → 22 testes a passar
 - `npm run build` no site → compilado sem erros
+
+## Portal de Documentação
+A documentação detalhada da instalação, utilização e regras de negócio encontra-se disponível na pasta `TP3_site/docs`.
+
