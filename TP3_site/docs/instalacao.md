@@ -30,3 +30,6 @@ Certifica-te de que tens permissões de escrita na pasta onde executas a aplica�
 
 ## Dependências Externas
 A aplicação principal foi desenvolvida utilizando apenas bibliotecas padrão do Python, não sendo necessário instalar pacotes externos adicionais.
+
+## Execução Rápida
+Dentro da pasta `TP2_app`, executa o comando `python main.py` (ou `python3 main.py` em Linux/macOS) para iniciar o programa.
